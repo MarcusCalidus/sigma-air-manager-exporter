@@ -10,7 +10,7 @@
         "moment": "^2.31.0",
         "papaparse": "^5.7.0",
         "rxjs": "^6.6.7",
-        "ws": "^8.19.0"
+        "ws": "^8.23.0"
     },
     "description": "",
     "devDependencies": {
